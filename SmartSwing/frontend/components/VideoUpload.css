@@ -1,0 +1,105 @@
+/* VideoUpload.css */
+
+.video-upload-container {
+  background: white;
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.video-upload-container h2 {
+  color: var(--gray-900);
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+}
+
+.drag-drop-area {
+  border: 3px dashed var(--gray-300);
+  border-radius: 1rem;
+  padding: 3rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background: var(--gray-50);
+}
+
+.drag-drop-area:hover {
+  border-color: var(--primary-color);
+  background: rgba(16, 185, 129, 0.05);
+}
+
+.drag-drop-area.active {
+  border-color: var(--primary-color);
+  background: rgba(16, 185, 129, 0.1);
+  transform: scale(1.02);
+}
+
+.drag-drop-content {
+  pointer-events: none;
+}
+
+.upload-icon {
+  width: 4rem;
+  height: 4rem;
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+}
+
+.drag-drop-text {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--gray-900);
+  margin-bottom: 0.5rem;
+}
+
+.drag-drop-subtext {
+  font-size: 0.9rem;
+  color: var(--gray-500);
+}
+
+.selected-file {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  background: var(--gray-100);
+  border-radius: 0.5rem;
+  border-left: 4px solid var(--primary-color);
+}
+
+.selected-file p {
+  color: var(--gray-700);
+  font-size: 0.95rem;
+}
+
+.error-message {
+  margin-top: 1rem;
+  padding: 1rem;
+  background: #fee2e2;
+  border-radius: 0.5rem;
+  color: #dc2626;
+  font-size: 0.9rem;
+}
+
+.upload-button {
+  display: block;
+  margin-top: 1.5rem;
+  width: 100%;
+  padding: 1rem;
+  background: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.upload-button:hover:not(:disabled) {
+  background: var(--primary-dark);
+}
+
+.upload-button:disabled {
+  background: var(--gray-400);
+  cursor: not-allowed;
+  opacity: 0.6;
+}
